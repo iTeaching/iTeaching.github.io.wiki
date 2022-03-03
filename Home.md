@@ -1,4 +1,5 @@
 Welcome to the iTeaching.github.io wiki!
+
 Política de commits
 
 La estrategia a utilizar por el Equipo de iTeachig es que para los distintos commits atenderá a "1 issue, 1 branch". De esta forma, se creará una única rama por cada "issue" en el tablero de desarrollo.
